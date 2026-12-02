@@ -3,7 +3,7 @@
 **Mapping of Integrated Fire Management stakeholder networks in Bolivia, Colombia, Ecuador and Peru**
 **Mapeo de redes de actores del Manejo Integral del Fuego en Bolivia, Colombia, Ecuador y Perú**
 
-**Version / Versión 1.1** · Bilingual / Bilingüe (ES · EN) · Output 1.1 / Producto 1.1 · AMAZONIA+ Programme / Programa AMAZONIA+
+**Version / Versión 1.0** · Bilingual / Bilingüe (ES · EN) · Output 1.1 / Producto 1.1 · AMAZONIA+ Programme / Programa AMAZONIA+
 
 🌐 **Interactive viewer / Visor interactivo:** <https://mif-amazonia-andina.github.io/>
 
@@ -132,7 +132,7 @@ Example: <https://mif-amazonia-andina.github.io/#en-normas>
 
 ### How to cite
 
-> Herrera-Alvarez, X., Araujo, A., Chávez, G., Ramoni-Perazzi, P., & Rivas-Torres, G. (2026). *Andean Amazon IFM Networks: Mapping of Integrated Fire Management stakeholder networks in Bolivia, Colombia, Ecuador and Peru* (Version 1.1) [Interactive viewer]. COOPI – Cooperazione Internazionale; Universidad San Francisco de Quito; AMAZONIA+ Programme (European Union – AICS). https://mif-amazonia-andina.github.io/
+> Herrera-Alvarez, X., Araujo, A., Chávez, G., Ramoni-Perazzi, P., & Rivas-Torres, G. (2026). *Andean Amazon IFM Networks: Mapping of Integrated Fire Management stakeholder networks in Bolivia, Colombia, Ecuador and Peru* (Version 1.0) [Interactive viewer]. COOPI – Cooperazione Internazionale; Universidad San Francisco de Quito; AMAZONIA+ Programme (European Union – AICS). https://mif-amazonia-andina.github.io/
 
 Please indicate the version consulted when citing the viewer.
 
@@ -164,8 +164,7 @@ It is funded by:
 
 | Version | Date | Changes |
 |---|---|---|
-| 1.0 | 2026 | First public release: bilingual viewer (ES/EN), satellite cover image, *Wildfires (ACTO)* section and methodology with the request for information. |
-| 1.1 | December 2026 | Updated project data: 196 projects and initiatives (3 added: two ECHO grants for Bolivia and the ACTO initiative on fire management at the Amazon Dialogues), corrected sources, status, dates and links for some projects, and a description of the record selection criteria and counts in the methodology. |
+| 1.0 | 2026 | First public release: bilingual viewer (ES/EN) with 196 projects and initiatives and 24 legal instruments, satellite cover image, *Wildfires (ACTO)* section, and methodology with the request for information and the record selection criteria. |
 
 ---
 
@@ -290,7 +289,7 @@ Ejemplo: <https://mif-amazonia-andina.github.io/#es-normas>
 
 ### Cómo citar
 
-> Herrera-Alvarez, X., Araujo, A., Chávez, G., Ramoni-Perazzi, P., & Rivas-Torres, G. (2026). *Redes MIF Amazonía Andina: Mapeo de redes de actores del Manejo Integral del Fuego en Bolivia, Colombia, Ecuador y Perú* (Versión 1.1) [Visor interactivo]. COOPI – Cooperazione Internazionale; Universidad San Francisco de Quito; Programa AMAZONIA+ (Unión Europea – AICS). https://mif-amazonia-andina.github.io/
+> Herrera-Alvarez, X., Araujo, A., Chávez, G., Ramoni-Perazzi, P., & Rivas-Torres, G. (2026). *Redes MIF Amazonía Andina: Mapeo de redes de actores del Manejo Integral del Fuego en Bolivia, Colombia, Ecuador y Perú* (Versión 1.0) [Visor interactivo]. COOPI – Cooperazione Internazionale; Universidad San Francisco de Quito; Programa AMAZONIA+ (Unión Europea – AICS). https://mif-amazonia-andina.github.io/
 
 Al citar el visor, indique la versión consultada.
 
@@ -322,5 +321,4 @@ Se financia con:
 
 | Versión | Fecha | Cambios |
 |---|---|---|
-| 1.0 | 2026 | Primera versión pública: visor bilingüe (ES/EN), portada satelital, sección *Incendios (OTCA)* y metodología con la solicitud de información. |
-| 1.1 | Diciembre de 2026 | Actualización de los datos de proyectos: 196 proyectos e iniciativas (3 nuevos: dos subvenciones ECHO para Bolivia y la iniciativa de la OTCA sobre manejo del fuego en los Diálogos Amazónicos), corrección de fuentes, estado, fechas y enlaces de algunos proyectos, y descripción de los criterios y cifras de selección de registros en la metodología. |
+| 1.0 | 2026 | Primera versión pública: visor bilingüe (ES/EN) con 196 proyectos e iniciativas y 24 normas, portada satelital, sección *Incendios (OTCA)* y metodología con la solicitud de información y los criterios de selección de registros. |
