@@ -3,7 +3,7 @@
 **Mapping of Integrated Fire Management stakeholder networks in Bolivia, Colombia, Ecuador and Peru**
 **Mapeo de redes de actores del Manejo Integral del Fuego en Bolivia, Colombia, Ecuador y Perú**
 
-**Version / Versión 1.0** · Bilingual / Bilingüe (ES · EN) · Output 1.1 / Producto 1.1 · AMAZONIA+ Programme / Programa AMAZONIA+
+**Version / Versión 1.1** · Bilingual / Bilingüe (ES · EN) · Output 1.1 / Producto 1.1 · AMAZONIA+ Programme / Programa AMAZONIA+
 
 🌐 **Interactive viewer / Visor interactivo:** <https://mif-amazonia-andina.github.io/>
 
@@ -27,10 +27,10 @@ The viewer was developed as Output 1.1 (Activity 1.1.1.2), “Development of net
 
 | Indicator | Value |
 |---|---|
-| Cooperation projects and initiatives | 193 |
+| Cooperation projects and initiatives | 196 |
 | Legal and policy instruments in force | 24 |
-| Stakeholders identified | 563 |
-| Stakeholder–project or instrument links | 1,231 |
+| Stakeholders identified | 565 |
+| Stakeholder–project or instrument links | 1,237 |
 | Geographical scope | 4 countries plus the pan-Amazonian scope |
 
 ### Sections of the viewer
@@ -63,6 +63,13 @@ The information was compiled through three complementary sources:
 
    In both cases, supporting documents were requested for each project. The request was disseminated through an infographic, which is reproduced in the *About* section, and **is now closed**. Records provided by institutional informants are marked “(institutional informant)” in the viewer.
 3. **Review of legal instruments.** The 24 legal and policy instruments in force were identified in FAOLEX, the legislative and policy database of FAO.
+
+**Selection of projects and initiatives.** A total of 1,043 unique records were screened: 1,022 from the seven repositories (ACTO 501, TOSSD 233, IATI 217, GCF 38, FAO 20, IDB 12 and GEF 1) and 21 provided by seven institutional informants. Each record was assessed against three criteria:
+- **Thematic:** the record describes an IFM or wildfire project or initiative. Incidental mentions of fire (burns, structural or urban fires, waste burning, figurative expressions) were excluded.
+- **Geographical:** the project is implemented in the Andean Amazon region of Bolivia, Colombia, Ecuador or Peru, or has a regional or global scope that includes these countries or relates to the Amazon. Records located only in other countries (including the Brazilian Amazon), with no country, or outside the Amazon region (the Chocó, the páramo or the Quito area) were excluded.
+- **Temporal:** the project started between 2015 and 2026. For TOSSD, records reported between 2019 and 2024 were considered.
+
+In all, 761 records were excluded and 282 were included. Because the same project could appear in several sources, languages or transactions, 86 records were consolidated, giving the 196 projects and initiatives shown in the viewer.
 
 Each stakeholder is classified by type (e.g. Latin American government, multilateral organization, NGO, academia, Indigenous or community organization) and by role:
 - **Legal instruments:** funder, implementer and partner.
@@ -125,7 +132,7 @@ Example: <https://mif-amazonia-andina.github.io/#en-normas>
 
 ### How to cite
 
-> Herrera-Alvarez, X., Araujo, A., Chávez, G., Ramoni-Perazzi, P., & Rivas-Torres, G. (2026). *Andean Amazon IFM Networks: Mapping of Integrated Fire Management stakeholder networks in Bolivia, Colombia, Ecuador and Peru* (Version 1.0) [Interactive viewer]. COOPI – Cooperazione Internazionale; Universidad San Francisco de Quito; AMAZONIA+ Programme (European Union – AICS). https://mif-amazonia-andina.github.io/
+> Herrera-Alvarez, X., Araujo, A., Chávez, G., Ramoni-Perazzi, P., & Rivas-Torres, G. (2026). *Andean Amazon IFM Networks: Mapping of Integrated Fire Management stakeholder networks in Bolivia, Colombia, Ecuador and Peru* (Version 1.1) [Interactive viewer]. COOPI – Cooperazione Internazionale; Universidad San Francisco de Quito; AMAZONIA+ Programme (European Union – AICS). https://mif-amazonia-andina.github.io/
 
 Please indicate the version consulted when citing the viewer.
 
@@ -158,6 +165,7 @@ It is funded by:
 | Version | Date | Changes |
 |---|---|---|
 | 1.0 | 2026 | First public release: bilingual viewer (ES/EN), satellite cover image, *Wildfires (ACTO)* section and methodology with the request for information. |
+| 1.1 | December 2026 | Updated project data: 196 projects and initiatives (3 added: two ECHO grants for Bolivia and the ACTO initiative on fire management at the Amazon Dialogues), corrected sources, status, dates and links for some projects, and a description of the record selection criteria and counts in the methodology. |
 
 ---
 
@@ -177,10 +185,10 @@ El visor se elaboró como Producto 1.1 (Actividad 1.1.1.2), «Desarrollo del map
 
 | Indicador | Valor |
 |---|---|
-| Proyectos e iniciativas de cooperación | 193 |
+| Proyectos e iniciativas de cooperación | 196 |
 | Normas e instrumentos de política vigentes | 24 |
-| Actores identificados | 563 |
-| Vínculos actor–proyecto o norma | 1231 |
+| Actores identificados | 565 |
+| Vínculos actor–proyecto o norma | 1237 |
 | Ámbito geográfico | 4 países y ámbito panamazónico |
 
 ### Secciones del visor
@@ -213,6 +221,13 @@ La información se reunió por tres vías complementarias:
 
    En ambos casos se pidieron documentos de respaldo de cada proyecto. La solicitud se difundió mediante una infografía, que se reproduce en la sección *Acerca de*, y **ya está cerrada**. En el visor, los registros aportados por informantes institucionales llevan la indicación «(informante)».
 3. **Revisión normativa.** Las 24 normas e instrumentos de política vigentes se identificaron en FAOLEX, la base de datos legislativa y de políticas de la FAO.
+
+**Selección de proyectos e iniciativas.** Se evaluaron 1043 registros únicos: 1022 de los siete repositorios (OTCA 501, TOSSD 233, IATI 217, GCF 38, FAO 20, BID 12 y GEF 1) y 21 aportados por siete instituciones informantes. Cada registro se revisó con tres criterios:
+- **Temático:** el registro describe un proyecto o una iniciativa de MIF o de incendios forestales. Se excluyeron las menciones incidentales del fuego (quemaduras, incendios estructurales o urbanos, quema de residuos, expresiones figuradas).
+- **Geográfico:** el proyecto se ejecuta en la región andino-amazónica de Bolivia, Colombia, Ecuador o Perú, o tiene un alcance regional o global que los incluye o se vincula a la Amazonía. Se excluyeron los registros ubicados solo en otros países (incluida la Amazonía de Brasil), sin país declarado o fuera de la región amazónica (el Chocó, el páramo o el entorno de Quito).
+- **Temporal:** el proyecto se inició entre 2015 y 2026. En TOSSD se consideraron los registros reportados entre 2019 y 2024.
+
+Se excluyeron 761 registros y se incluyeron 282. Como un mismo proyecto podía figurar en varias fuentes, idiomas o transacciones, se consolidaron 86 registros, de modo que el visor reúne 196 proyectos e iniciativas.
 
 Cada actor se clasifica por tipo (por ejemplo, gobierno latinoamericano, organismo multilateral, ONG, academia, organización indígena o comunitaria) y por rol:
 - **Normas:** financiador, implementador y socio.
@@ -275,7 +290,7 @@ Ejemplo: <https://mif-amazonia-andina.github.io/#es-normas>
 
 ### Cómo citar
 
-> Herrera-Alvarez, X., Araujo, A., Chávez, G., Ramoni-Perazzi, P., & Rivas-Torres, G. (2026). *Redes MIF Amazonía Andina: Mapeo de redes de actores del Manejo Integral del Fuego en Bolivia, Colombia, Ecuador y Perú* (Versión 1.0) [Visor interactivo]. COOPI – Cooperazione Internazionale; Universidad San Francisco de Quito; Programa AMAZONIA+ (Unión Europea – AICS). https://mif-amazonia-andina.github.io/
+> Herrera-Alvarez, X., Araujo, A., Chávez, G., Ramoni-Perazzi, P., & Rivas-Torres, G. (2026). *Redes MIF Amazonía Andina: Mapeo de redes de actores del Manejo Integral del Fuego en Bolivia, Colombia, Ecuador y Perú* (Versión 1.1) [Visor interactivo]. COOPI – Cooperazione Internazionale; Universidad San Francisco de Quito; Programa AMAZONIA+ (Unión Europea – AICS). https://mif-amazonia-andina.github.io/
 
 Al citar el visor, indique la versión consultada.
 
@@ -308,3 +323,4 @@ Se financia con:
 | Versión | Fecha | Cambios |
 |---|---|---|
 | 1.0 | 2026 | Primera versión pública: visor bilingüe (ES/EN), portada satelital, sección *Incendios (OTCA)* y metodología con la solicitud de información. |
+| 1.1 | Diciembre de 2026 | Actualización de los datos de proyectos: 196 proyectos e iniciativas (3 nuevos: dos subvenciones ECHO para Bolivia y la iniciativa de la OTCA sobre manejo del fuego en los Diálogos Amazónicos), corrección de fuentes, estado, fechas y enlaces de algunos proyectos, y descripción de los criterios y cifras de selección de registros en la metodología. |
