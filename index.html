@@ -709,6 +709,26 @@ footer .fcontact a,footer .fcontact .inl{color:inherit}
   var alcP = function (x) { return EN() ? (E.alc[x] || x) : x; };
   var repoTok = function (x) { return EN() ? (E.repo[x] || x.replace(' (informante)', ' (institutional informant)')) : x; };
   var repoL = function (s) { return String(s).split('+').map(function (x) { return repoTok(x.trim()); }).join(' + '); };
+  // Fuentes individuales de un proyecto ("IATI + TOSSD" -> ["IATI", "TOSSD"])
+  var repoList = function (s) { return String(s || '').split('+').map(function (x) { return x.trim(); }).filter(Boolean); };
+  // Nombre completo de cada repositorio e informante, con su acrónimo (filtro «Repositorio»)
+  var REPO_FULL = {
+    'OTCA': ['Organización del Tratado de Cooperación Amazónica (OTCA)', 'Amazon Cooperation Treaty Organization (ACTO)'],
+    'TOSSD': ['Apoyo Oficial Total para el Desarrollo Sostenible (TOSSD)', 'Total Official Support for Sustainable Development (TOSSD)'],
+    'IATI': ['Iniciativa Internacional para la Transparencia de la Ayuda (IATI)', 'International Aid Transparency Initiative (IATI)'],
+    'GCF': ['Fondo Verde para el Clima (GCF)', 'Green Climate Fund (GCF)'],
+    'GEF': ['Fondo para el Medio Ambiente Mundial (GEF)', 'Global Environment Facility (GEF)'],
+    'BID': ['Banco Interamericano de Desarrollo (BID)', 'Inter-American Development Bank (IDB)'],
+    'FAO': ['Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO)', 'Food and Agriculture Organization of the United Nations (FAO)'],
+    'CDA (informante)': ['Corporación para el Desarrollo Sostenible del Norte y el Oriente Amazónico (CDA) – informante', 'Corporation for the Sustainable Development of the Northern and Eastern Amazon (CDA) – institutional informant'],
+    'FAO (informante)': ['Organización de las Naciones Unidas para la Alimentación y la Agricultura (FAO) – informante', 'Food and Agriculture Organization of the United Nations (FAO) – institutional informant'],
+    'IBAMA (informante)': ['Instituto Brasileño del Medio Ambiente y de los Recursos Naturales Renovables (IBAMA) – informante', 'Brazilian Institute of Environment and Renewable Natural Resources (IBAMA) – institutional informant'],
+    'INAMHI (informante)': ['Instituto Nacional de Meteorología e Hidrología (INAMHI) – informante', 'National Institute of Meteorology and Hydrology (INAMHI) – institutional informant'],
+    'ITTO (informante)': ['Organización Internacional de las Maderas Tropicales (ITTO) – informante', 'International Tropical Timber Organization (ITTO) – institutional informant'],
+    'UNACH (informante)': ['Universidad Nacional de Chimborazo (UNACH) – informante', 'National University of Chimborazo (UNACH) – institutional informant'],
+    'Dirección Nacional de Bomberos de Colombia (informante)': ['Dirección Nacional de Bomberos de Colombia (DNBC) – informante', 'National Directorate of Fire Departments of Colombia (DNBC) – institutional informant']
+  };
+  var repoFull = function (x) { var f = REPO_FULL[x]; return f ? f[EN() ? 1 : 0] : repoTok(x); };
   var nName = function (n) { return EN() ? (E.norm[n.id] || n.nombre) : n.nombre; };
   var vig = function (x) { return EN() ? (E.vig[x] || x) : x; };
   var nota = function (x) { return EN() ? (E.nota[x] || x) : x; };
@@ -830,7 +850,11 @@ footer .fcontact a,footer .fcontact .inl{color:inherit}
     var root = document.getElementById('tab-proyectos');
     pageHead(root, t('pEyebrow'), t('pTitle'), t('pText'));
     var years = uniq(P.map(function (p) { return p.ini; }).filter(Boolean)).sort();
-    var repos = uniq(P.map(function (p) { return p.repo; })).map(function (x) { return [x, repoL(x)]; }).sort(byLabel);
+    // Cada repositorio e informante por separado: primero los repositorios y después los informantes
+    var esInf = function (x) { return x.indexOf('(informante)') >= 0 ? 1 : 0; };
+    var repos = uniq([].concat.apply([], P.map(function (p) { return repoList(p.repo); })))
+      .map(function (x) { return [x, repoFull(x)]; })
+      .sort(function (a, b) { return (esInf(a[0]) - esInf(b[0])) || byLabel(a, b); });
     var estados = uniq(P.map(function (p) { return p.estado; })).map(function (x) { return [x, est(x)]; }).sort(byLabel);
     var tiposP = TIPO_ORDEN.filter(function (x) { return PR.some(function (r) { return r.tipo === x; }); });
     var rolesP = Object.keys(ROL).filter(function (r) { return PR.some(function (x) { return x.rol === r; }); });
@@ -867,7 +891,7 @@ footer .fcontact a,footer .fcontact .inl{color:inherit}
       if (pais === '__multi') { if (p.alcance === 'Nacional') return false; }
       else if (pais && p.pais.split(';').map(function (s) { return s.trim(); }).indexOf(pais) < 0) return false;
       if (estado && p.estado !== estado) return false;
-      if (repo && p.repo !== repo) return false;
+      if (repo && repoList(p.repo).indexOf(repo) < 0) return false;
       if (ini && (!p.ini || p.ini < +ini)) return false;
       return true;
     });

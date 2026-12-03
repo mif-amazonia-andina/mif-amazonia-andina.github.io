@@ -38,7 +38,7 @@ The viewer was developed as Output 1.1 (Activity 1.1.1.2), “Development of net
 | Section | Content |
 |---|---|
 | **Home** | Overview, key figures, access to each section and a gallery of wildfires in the Andean Amazon. |
-| **Projects and initiatives** | International cooperation projects and initiatives with their funders, implementers and partners. They can be filtered by country, stakeholder type, role, status, repository and start year. |
+| **Projects and initiatives** | International cooperation projects and initiatives with their funders, implementers and partners. They can be filtered by country, stakeholder type, role, status, repository and start year. The repository filter lists each repository and institutional informant separately, by full name and acronym; a project recorded in several sources appears under each of them. |
 | **Legal instruments** | The 24 instruments in force, the stakeholders they mention, the articles that involve each one and a brief description of its role. |
 | **Comparison** | Compares the stakeholders in the regulatory framework with those in international cooperation. |
 | **Find a stakeholder** | Search for an institution to see the projects, initiatives and legal instruments in which it participates. |
@@ -195,7 +195,7 @@ El visor se elaboró como Producto 1.1 (Actividad 1.1.1.2), «Desarrollo del map
 | Sección | Contenido |
 |---|---|
 | **Inicio** | Presentación, cifras principales, acceso a cada sección y galería de incendios en la Amazonía andina. |
-| **Proyectos e iniciativas** | Proyectos e iniciativas de cooperación internacional con sus financiadores, implementadores y socios. Se pueden filtrar por país, tipo de actor, rol, estado, repositorio y año de inicio. |
+| **Proyectos e iniciativas** | Proyectos e iniciativas de cooperación internacional con sus financiadores, implementadores y socios. Se pueden filtrar por país, tipo de actor, rol, estado, repositorio y año de inicio. El filtro de repositorio muestra cada repositorio e informante por separado, con su nombre completo y su acrónimo; un proyecto registrado en varias fuentes aparece en cada una de ellas. |
 | **Normas** | Las 24 normas vigentes, los actores que mencionan, los artículos que involucran a cada uno y una breve explicación de su rol. |
 | **Comparación** | Compara los actores del marco normativo con los de la cooperación internacional. |
 | **Buscar actor** | Búsqueda de una institución para ver en qué proyectos, iniciativas y normas participa. |
